@@ -4,7 +4,7 @@
     "label": "Postdoctoral Researcher",
     "image": "",
     "email": "angelo.rodio@liu.se",
-    "phone": "+46 76 447 68 29",
+    "phone": "+46 13 28 13 72",
     "url": "https://arodio.github.io",
     "summary": "Postdoctoral researcher at Linköping University working on decentralized and federated learning: convergence theory, communication, privacy, and energy efficiency.",
     "location": {
@@ -39,9 +39,9 @@
       "startDate": "2024-09-15",
       "summary": "Department of Electrical Engineering (ISY), Division of Communication Systems. Hosts: Erik G. Larsson and Zheng Chen.",
       "highlights": [
-        "Teaching: Distributed Information Processing and Machine Learning (TSKS38), 12h in 2025 and 28h in 2026.",
-        "Supervision: MSc theses of Mehran Mamivand and Camilla Samuelsson (2026).",
-        "Session chair at AAAI 2026 and IEEE ITW 2025."
+        "Teaching: TSKS38 Distributed Information Processing and Machine Learning, 12h in 2025 and 29h in 2026.",
+        "Supervision: MSc theses of Camilla Samuelsson (supervisor) and Mehran Mamivand (co-supervisor with Zheng Chen), 2026; mentoring of the PhD student Daniel Pérez Herrera.",
+        "Programme committee member and session chair at AAAI-26; session chair at IEEE ITW 2025."
       ]
     },
     {
@@ -59,7 +59,7 @@
       "url": "https://www.gruppotim.it/en.html",
       "startDate": "2020-09-01",
       "endDate": "2021-03-31",
-      "summary": "Technical consulting, implementation and integration support on a cloud platform.",
+      "summary": "Pre-sales engineer for cloud, network and security.",
       "highlights": []
     }
   ],
@@ -68,7 +68,7 @@
       "institution": "Centre Inria d'Université Côte d'Azur",
       "location": "France",
       "url": "https://theses.hal.science/tel-04685040",
-      "area": "Thesis: Client Heterogeneity in Federated Learning Systems. Advisors: Giovanni Neglia, Alain Jean-Marie",
+      "area": "Thesis: Client Heterogeneity in Federated Learning Systems. Supervisors: Giovanni Neglia, Alain Jean-Marie. Reviewers: H. Vincent Poor, Michele Rossi. Examiners: Erik G. Larsson, Francesco Malandrino, Walid Dabbous (president of the jury)",
       "studyType": "PhD in Computer Science",
       "startDate": "2021-04-01",
       "endDate": "2024-07-03",
@@ -78,9 +78,9 @@
     {
       "institution": "Université Côte d'Azur",
       "location": "France",
-      "url": "https://ubinet.univ-cotedazur.fr/node/76",
-      "area": "Grade: Très bien. Mentors: Arnaud Legout, Chadi Barakat",
-      "studyType": "MSc in Computer Engineering, Double Degree",
+      "url": "https://ubinet.univ-cotedazur.fr/",
+      "area": "Grade: Très bien. Internship at Inria (DIANA team): Data Augmentation for Wi-Fi Fingerprint-Based Localization in Indoor Environments. Supervisors: Arnaud Legout, Chadi Barakat",
+      "studyType": "Master’s degree in Computer Science (Master Informatique, Ubinet), Double Degree",
       "startDate": "2019-09-01",
       "endDate": "2020-08-31",
       "score": "",
@@ -90,7 +90,7 @@
       "institution": "Politecnico di Bari",
       "location": "Italy",
       "url": "https://poliba.coursecatalogue.cineca.it/corsi/2017/10016",
-      "area": "Grade: 110/110 cum laude. Mentor: Luigi Alfredo Grieco",
+      "area": "Grade: 110/110 cum laude. Thesis: Wi-Fi Fingerprint-Based Localization in Indoor Environments: The Problem of High Data Collection Cost Solved through Virtual Generation of Fingerprints. Supervisors: Luigi Alfredo Grieco, Chadi Barakat, Arnaud Legout",
       "studyType": "MSc in Telecommunications Engineering",
       "startDate": "2018-10-01",
       "endDate": "2020-09-30",
@@ -101,8 +101,8 @@
       "institution": "Politecnico di Bari",
       "location": "Italy",
       "url": "https://poliba.coursecatalogue.cineca.it/corsi/2016/10260?codicione=0720206200800001",
-      "area": "Grade: 109/110. Mentors: Giuseppe Piro, Gennaro Boggia",
-      "studyType": "BSc in Computer Engineering",
+      "area": "Grade: 109/110. Thesis: Study of the Bit Error Rate in Communication Systems Based on Molecular Diffusion. Supervisors: Gennaro Boggia, Giuseppe Piro",
+      "studyType": "BSc in Computer and Automation Engineering",
       "startDate": "2014-09-15",
       "endDate": "2018-02-28",
       "score": "",
@@ -115,7 +115,7 @@
       "date": "2026-06",
       "awarder": "Vinnova, Sweden",
       "url": "https://www.vinnova.se/en/calls-for-proposals/utlysning-2024-01247/individual-mobility-within-6g-for-2026-01013",
-      "summary": "Project MADELEINE: Massive Decentralised Learning in the Network Edge (ref. 2026-01731), call: Individual mobility within 6G for collaborations with the USA and Singapore. Sole applicant and project leader."
+      "summary": "Project MADELEINE: Massive Decentralised Learning in the Network Edge (ref. 2026-01731), call: Individual mobility within 6G for collaborations with the USA and Singapore. Main applicant and project leader; recipient: Linköping University."
     },
     {
       "title": "IEEE Information Theory Society Travel Grant",
@@ -132,6 +132,13 @@
       "summary": "For ACM SIGMETRICS 2024."
     },
     {
+      "title": "RISE Academy Award, Thematic Schools Program",
+      "date": "2023-10",
+      "awarder": "Université Côte d’Azur, France",
+      "url": "https://ds4h.univ-cotedazur.eu/3-phd-students-laureates-of-the-rise-academy-%E2%80%9Cthematic-schools%E2%80%9D-funding-program",
+      "summary": "One of the three first laureates; funded my participation in the GDR RSD Summer School on Distributed Learning, Lyon, September 2023."
+    },
+    {
       "title": "3IA Côte d'Azur Doctoral Fellowship",
       "date": "2021-04",
       "awarder": "3IA Côte d'Azur, France",
@@ -145,12 +152,18 @@
       "date": "2026-03",
       "issuer": "Conseil National des Universités, France",
       "icon": "fa-solid fa-graduation-cap"
+    },
+    {
+      "name": "Professional qualification as an engineer (Esame di Stato), information engineering, section A",
+      "date": "2020",
+      "issuer": "Politecnico di Bari, Italy",
+      "icon": "fa-solid fa-certificate"
     }
   ],
   "publications": [
     {
       "name": "Carbon-Aware Client and Time Scheduling for Green Federated Learning",
-      "publisher": "Performance Evaluation",
+      "publisher": "Performance Evaluation, vol. 174",
       "releaseDate": "2026-10-13",
       "url": "https://doi.org/10.1016/j.peva.2026.102597",
       "summary": "D. R. Arputharaj, C. Rodriguez, A. Rodio, G. Neglia."

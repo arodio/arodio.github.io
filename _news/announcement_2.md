@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Presented a talk at the [Workshop on Frugal Machine Learning](https://miai.univ-grenoble-alpes.fr/journees-sur-la-recherche-en-apprentissage-frugal-24-25-novembre-2022-880418.kjsp), Université Grenoble Alpes, France.
+Presented a talk at the Workshop on Frugal Machine Learning, Université Grenoble Alpes, France.
