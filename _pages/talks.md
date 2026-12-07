@@ -10,7 +10,7 @@ nav_order: 3
 ## 🎓 PhD Defense
 
 - [Talk](https://docs.google.com/presentation/d/1RWAbhosvLWfZ5mA8jkapKzXk10fao2Ts/edit?usp=sharing&ouid=101817022771990954456&rtpof=true&sd=true): **"Client Heterogeneity in Federated Learning Systems"**  
-  *Centre Inria d’Université Côte d’Azur, France*  
+  _Centre Inria d’Université Côte d’Azur, France_  
   July 3, 2024
 
 ---
@@ -85,8 +85,9 @@ nav_order: 3
 
 ## 🗓️ 2022
 
-- [Talk](../assets/pdf/talk_jraf_2022.pdf): **"Federated Learning under Heterogeneous and Correlated Client Availability"**  
-  - _[SophI.A Summit 2022](https://univ-cotedazur.fr/events-uca/sophia-summit)_, Sophia-Antipolis, France — November 23, 2022  
+- [Talk](../assets/pdf/talk_jraf_2022.pdf): **"Federated Learning under Heterogeneous and Correlated Client Availability"**
+
+  - _[SophI.A Summit 2022](https://univ-cotedazur.fr/events-uca/sophia-summit)_, Sophia-Antipolis, France — November 23, 2022
   - _Workshop on Frugal Machine Learning_, Université Grenoble Alpes — November 25, 2022
 
 - [Poster](../assets/pdf/poster_3ia_2022.pdf): **"Federated Learning under Intermittent and Correlated Client Availability"**  

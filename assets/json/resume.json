@@ -267,25 +267,12 @@
     {
       "name": "Research",
       "icon": "",
-      "keywords": [
-        "Decentralized Learning",
-        "Federated Learning",
-        "Convergence Analysis",
-        "Communication Efficiency",
-        "Privacy",
-        "Energy Efficiency"
-      ]
+      "keywords": ["Decentralized Learning", "Federated Learning", "Convergence Analysis", "Communication Efficiency", "Privacy", "Energy Efficiency"]
     },
     {
       "name": "Methods",
       "icon": "",
-      "keywords": [
-        "Optimization",
-        "Linear Algebra",
-        "Graph Theory",
-        "Stochastic Modeling",
-        "Statistical Learning Theory"
-      ]
+      "keywords": ["Optimization", "Linear Algebra", "Graph Theory", "Stochastic Modeling", "Statistical Learning Theory"]
     }
   ],
   "references": [

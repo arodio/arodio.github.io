@@ -12,4 +12,4 @@ Through a double-degree program, I also obtained a Master’s degree in Computer
 
 I defended my PhD thesis titled ["Client Heterogeneity in Federated Learning Systems"](https://theses.fr/2024COAZ4029) at Inria and Université Côte d’Azur, France, on July 3rd, 2024, supervised by Dr. [Giovanni Neglia](http://www-sop.inria.fr/members/Giovanni.Neglia/) and Dr. [Alain Jean-Marie](https://www-sop.inria.fr/members/Alain.Jean-Marie/).
 
-For more details, please refer to my [CV](../assets/pdf/cv.pdf) *(updated December 2026)*.
+For more details, please refer to my [CV](../assets/pdf/cv.pdf) _(updated December 2026)_.
